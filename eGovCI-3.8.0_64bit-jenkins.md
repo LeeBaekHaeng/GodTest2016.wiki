@@ -17,3 +17,8 @@ initialAdminPassword
 사용자 이름: admin
 
 비밀번호: admin
+***
+
+설정: http://localhost:8080/jenkins/user/admin/configure
+Password: admin
+
