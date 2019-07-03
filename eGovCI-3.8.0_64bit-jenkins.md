@@ -13,5 +13,7 @@ initialAdminPassword
 ***
 
 주소: http://localhost:8080/jenkins
+
 사용자 이름: admin
+
 비밀번호: admin
