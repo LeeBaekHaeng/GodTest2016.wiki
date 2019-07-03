@@ -20,5 +20,6 @@ initialAdminPassword
 ***
 
 설정: http://localhost:8080/jenkins/user/admin/configure
+
 Password: admin
 
